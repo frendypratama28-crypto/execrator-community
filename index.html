@@ -1,28 +1,559 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101014"><title>EXECREATOR Community</title>
-<style>
-:root{--bg:#101014;--panel:#1b1b22;--red:#e53935;--gold:#ffc857;--muted:#aaaab4;--line:#34343d}*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;background:var(--bg);color:#f5f5f5;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1100px,92%);margin:auto}header{position:sticky;top:0;background:#101014f5;border-bottom:1px solid var(--line);z-index:5}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:21px;font-weight:900;letter-spacing:2px;color:var(--gold)}nav{display:flex;gap:20px;color:var(--muted);font-size:14px}.hero{padding:90px 0;background:radial-gradient(circle at 80% 20%,#e5393538,transparent 38%),radial-gradient(circle at 10% 90%,#ffc85720,transparent 35%)}.tag{color:var(--gold);font-size:12px;letter-spacing:2px;border:1px solid #ffc85766;border-radius:25px;padding:7px 13px;display:inline-block;margin-bottom:20px}h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin-bottom:20px}h1 span{color:var(--red)}.hero p{max-width:650px;color:var(--muted);font-size:17px;margin-bottom:25px}.btn{background:var(--red);color:white;border:0;border-radius:8px;padding:13px 20px;font-weight:bold;cursor:pointer}.btn.gold{background:var(--gold);color:#151515}section{padding:70px 0}.title{text-align:center;margin-bottom:35px}.title h2{font-size:34px}.title p,.card p,.intro{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,.form{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:24px}.card h3{color:var(--gold);margin:8px 0}.join{background:#15151b}.form{max-width:720px;margin:auto}.form h2{font-size:28px}.intro{margin:5px 0 22px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field.full{grid-column:1/-1}label{display:block;font-size:13px;margin-bottom:6px}input,textarea{width:100%;padding:12px;border:1px solid #41414a;background:#101014;color:white;border-radius:8px;font:inherit}input:focus,textarea:focus{outline:1px solid var(--gold)}.field{margin-bottom:12px}.note{font-size:12px;color:var(--muted);margin:12px 0}.form button{width:100%}.msg{display:none;margin-top:15px;padding:12px;border-radius:8px;overflow-wrap:anywhere}.msg.ok{display:block;color:#9df0b3;background:#163321}.msg.bad{display:block;color:#ffaaaa;background:#3b1b1b}.statusbox{max-width:720px;margin:22px auto 0;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:13px}.statusbox h3{margin-bottom:12px;color:var(--gold)}footer{text-align:center;border-top:1px solid var(--line);padding:28px;color:var(--muted);font-size:13px}.admin{font-size:11px;color:#777;margin-top:8px;display:inline-block}@media(max-width:700px){.nav{flex-direction:column;padding:12px}nav{gap:13px;flex-wrap:wrap;justify-content:center}.hero{padding:60px 0}.grid,.fields{grid-template-columns:1fr}.field.full{grid-column:auto}}
-</style></head><body>
-<header><div class="container nav"><a class="brand" href="#home">EXECREATOR</a><nav><a href="#home">Beranda</a><a href="#about">Tentang</a><a href="#program">Program</a><a href="#join">Daftar</a><a href="#status">Cek Status</a></nav></div></header>
-<main><section class="hero" id="home"><div class="container"><span class="tag">FREE FIRE CREATOR COMMUNITY</span><h1>CREATE YOUR<br><span>OWN LEGACY.</span></h1><p>Komunitas kreator Free Fire untuk berkarya, berbagi ide, membangun relasi, dan berkembang bersama.</p><a class="btn gold" href="#join">DAFTAR SEKARANG</a></div></section>
-<section id="about"><div class="container"><div class="title"><h2>TENTANG EXECREATOR</h2><p>Satu komunitas, banyak kreativitas, satu tujuan untuk berkembang.</p></div><div class="grid"><article class="card"><div>🎮</div><h3>Komunitas</h3><p>Tempat berkumpulnya kreator yang memiliki minat terhadap Free Fire.</p></article><article class="card"><div>🎬</div><h3>Kreativitas</h3><p>Mengembangkan ide dan karya konten dengan ciri khas masing-masing.</p></article><article class="card"><div>🤝</div><h3>Kolaborasi</h3><p>Membangun kerja sama dan saling mendukung antaranggota.</p></article></div></div></section>
-<section id="program"><div class="container"><div class="title"><h2>PROGRAM KOMUNITAS</h2><p>Kegiatan untuk mendukung perkembangan kreator.</p></div><div class="grid"><article class="card"><h3>Content Creator</h3><p>Mengembangkan konten Free Fire di berbagai platform.</p></article><article class="card"><h3>Event Komunitas</h3><p>Kegiatan bersama untuk mempererat hubungan anggota.</p></article><article class="card"><h3>Pengembangan</h3><p>Berbagi pengalaman dan belajar meningkatkan kualitas konten.</p></article></div></div></section>
-<section class="join" id="join"><div class="container"><form class="form" id="registrationForm"><h2>FORMULIR PENDAFTARAN</h2><p class="intro">Isi data dengan benar untuk mendaftar menjadi anggota EXECREATOR.</p><div class="fields">
-<div class="field"><label for="nama">Nama *</label><input id="nama" name="nama" maxlength="40" required></div>
-<div class="field"><label for="tiktok">Username TikTok *</label><input id="tiktok" name="tiktok" maxlength="50" placeholder="@username" required></div>
-<div class="field"><label for="ign">Nama In Game (IGN) *</label><input id="ign" name="ign" maxlength="40" required></div>
-<div class="field"><label for="contact">Nomor WhatsApp / kontak *</label><input id="contact" name="contact" maxlength="60" required></div>
-<div class="field full"><label for="role">Minat / peran konten</label><input id="role" name="role" maxlength="100" placeholder="Contoh: editor, gameplay, streamer"></div>
-<div class="field full"><label for="reason">Alasan ingin bergabung</label><textarea id="reason" name="reason" rows="3" maxlength="300"></textarea></div></div><p class="note">* Wajib diisi. Gunakan kontak yang sama saat melakukan pengecekan status.</p><button class="btn" id="submitBtn">KIRIM PENDAFTARAN</button><div id="formMsg" class="msg" role="status"></div></form>
-<div class="statusbox" id="status"><h3>CEK STATUS PENDAFTARAN</h3><p class="intro">Masukkan nomor pendaftaran dan kontak yang digunakan saat mendaftar.</p><div class="fields"><div class="field"><label for="nomorStatus">Nomor pendaftaran</label><input id="nomorStatus" placeholder="EXE-XXXXXXXX"></div><div class="field"><label for="contactStatus">Nomor WhatsApp / kontak</label><input id="contactStatus" placeholder="Kontak saat mendaftar"></div></div><button class="btn gold" id="checkBtn" type="button">CEK STATUS</button><div id="statusMsg" class="msg"></div></div>
-</div></section></main><footer>© <span id="year"></span> EXECREATOR Community<br><a class="admin" href="https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xj5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec?view=admin">ADMIN</a></footer>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101014">
+  <meta name="description" content="EXECREATOR — Komunitas Kreator Free Fire. Berkarya, berkolaborasi, dan berkembang bersama.">
+  <title>EXECREATOR | Free Fire Creator Community</title>
+
+  <style>
+    :root {
+      --bg: #101014;
+      --panel: #19191f;
+      --red: #e53935;
+      --gold: #ffc857;
+      --white: #f5f5f5;
+      --muted: #aaaab4;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(16,16,20,.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .navbar {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: var(--gold);
+      font-size: 21px;
+    }
+
+    .brand img {
+      width: 45px;
+      height: 45px;
+      object-fit: contain;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      padding: 95px 0 85px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(229,57,53,.22), transparent 35%),
+        radial-gradient(circle at 10% 90%, rgba(255,200,87,.1), transparent 35%);
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .tag {
+      display: inline-block;
+      border: 1px solid rgba(255,200,87,.4);
+      color: var(--gold);
+      border-radius: 30px;
+      padding: 7px 15px;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      line-height: 1.05;
+      font-weight: 900;
+      margin-bottom: 20px;
+    }
+
+    h1 span { color: var(--red); }
+
+    .hero p {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 17px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 8px;
+      font-weight: bold;
+      background: var(--red);
+      color: white;
+      border: 0;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      background: #c62828;
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #171717;
+    }
+
+    .btn-gold:hover { background: #f0b83f; }
+
+    section { padding: 75px 0; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-title h2 {
+      font-size: clamp(28px, 5vw, 40px);
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 14px;
+    }
+
+    .card .symbol {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--gold);
+      margin-bottom: 9px;
+    }
+
+    .card p { color: var(--muted); font-size: 14px; }
+
+    .join-section {
+      background: #15151b;
+    }
+
+    .form-wrap {
+      max-width: 720px;
+      margin: auto;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(20px, 5vw, 38px);
+    }
+
+    .form-wrap h2 {
+      font-size: 29px;
+      margin-bottom: 8px;
+    }
+
+    .form-intro {
+      color: var(--muted);
+      margin-bottom: 25px;
+      font-size: 14px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 17px;
+    }
+
+    .field { margin-bottom: 17px; }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 7px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 8px;
+      border: 1px solid #393943;
+      background: #101014;
+      color: white;
+      font: inherit;
+      outline: none;
+    }
+
+    input:focus, textarea:focus {
+      border-color: var(--gold);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #777783;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 15px 0;
+    }
+
+    #submitBtn {
+      width: 100%;
+      font-size: 15px;
+    }
+
+    #formMessage {
+      display: none;
+      padding: 14px;
+      margin-top: 17px;
+      border-radius: 8px;
+      font-size: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    #formMessage.success {
+      display: block;
+      color: #a8f0bd;
+      background: rgba(46,160,90,.13);
+      border: 1px solid rgba(46,160,90,.4);
+    }
+
+    #formMessage.error {
+      display: block;
+      color: #ffaaaa;
+      background: rgba(229,57,53,.12);
+      border: 1px solid rgba(229,57,53,.4);
+    }
+
+    footer {
+      padding: 30px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      .navbar {
+        flex-direction: column;
+        padding: 13px 0;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero { padding: 65px 0; }
+
+      .grid { grid-template-columns: 1fr; }
+
+      .form-grid { grid-template-columns: 1fr; }
+
+      .field.full { grid-column: auto; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="#" class="brand">
+      <img src="execreator-logo-transparent.png" alt="Logo EXECREATOR"
+           onerror="this.style.display='none'">
+      EXECREATOR
+    </a>
+
+    <nav>
+      <a href="#home">Beranda</a>
+      <a href="#about">Tentang</a>
+      <a href="#program">Program</a>
+      <a href="#join">Gabung</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="tag">FREE FIRE CREATOR COMMUNITY</div>
+        <h1>CREATE YOUR<br><span>OWN LEGACY.</span></h1>
+        <p>
+          EXECREATOR adalah komunitas kreator Free Fire untuk berkarya,
+          berbagi ide, membangun relasi, dan berkembang bersama.
+        </p>
+        <a class="btn btn-gold" href="#join">DAFTAR SEKARANG</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>TENTANG EXECREATOR</h2>
+        <p>Satu komunitas, banyak kreativitas, satu tujuan untuk berkembang.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="symbol">🎮</div>
+          <h3>Komunitas</h3>
+          <p>Tempat berkumpulnya kreator yang memiliki minat terhadap Free Fire.</p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🎬</div>
+          <h3>Kreativitas</h3>
+          <p>Mengembangkan ide dan karya konten dengan ciri khas masing-masing.</p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🤝</div>
+          <h3>Kolaborasi</h3>
+          <p>Membangun kerja sama dan saling mendukung antaranggota komunitas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="container">
+      <div class="section-title">
+        <h2>PROGRAM KOMUNITAS</h2>
+        <p>Kegiatan untuk mendukung perkembangan kreator.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="symbol">📱</div>
+          <h3>Content Creator</h3>
+          <p>Mengembangkan konten Free Fire di platform TikTok.</p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🔥</div>
+          <h3>Event Komunitas</h3>
+          <p>Kegiatan bersama untuk mempererat hubungan antaranggota.</p>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🚀</div>
+          <h3>Pengembangan</h3>
+          <p>Berbagi pengalaman dan belajar meningkatkan kualitas konten.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="join-section" id="join">
+    <div class="container">
+      <div class="form-wrap">
+        <h2>FORMULIR PENDAFTARAN</h2>
+        <p class="form-intro">
+          Isi data berikut dengan benar untuk mendaftar sebagai anggota EXECREATOR.
+        </p>
+
+        <form id="registrationForm">
+          <div class="form-grid">
+
+            <div class="field">
+              <label for="nama">Nama Creator *</label>
+              <input id="nama" name="nama" type="text"
+                     placeholder="Masukkan nama kreator" required maxlength="80">
+            </div>
+
+            <div class="field">
+              <label for="tiktok">Username TikTok *</label>
+              <input id="tiktok" name="tiktok" type="text"
+                     placeholder="@username" required maxlength="80">
+            </div>
+
+            <div class="field">
+              <label for="idff">ID Free Fire *</label>
+              <input id="idff" name="idff" type="text"
+                     placeholder="Masukkan ID Free Fire" required maxlength="30">
+            </div>
+
+            <div class="field">
+              <label for="ign">Nama In Game *</label>
+              <input id="ign" name="ign" type="text"
+                     placeholder="Nama akun di dalam game" required maxlength="80">
+            </div>
+
+            <div class="field">
+              <label for="usia">Usia *</label>
+              <input id="usia" name="usia" type="number"
+                     placeholder="Masukkan usia" min="13" max="100" required>
+            </div>
+
+            <div class="field">
+              <label for="link">Link Konten *</label>
+              <input id="link" name="link" type="url"
+                     placeholder="https://www.tiktok.com/..." required maxlength="500">
+            </div>
+
+          </div>
+
+          <p class="form-note">
+            * Wajib diisi. Pastikan data sudah benar sebelum dikirim.
+            Jika belum cukup umur, mintalah izin orang tua/wali sebelum
+            mengirimkan data pendaftaran.
+          </p>
+
+          <button class="btn" id="submitBtn" type="submit">
+            KIRIM PENDAFTARAN
+          </button>
+
+          <div id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> EXECREATOR — Free Fire Creator Community.
+    Berkarya dan berkembang bersama.
+  </div>
+</footer>
+
 <script>
-const SCRIPT_URL="https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
-$("year").textContent=new Date().getFullYear();
-function $(id){return document.getElementById(id)}function message(el,text,ok){el.textContent=text;el.className="msg "+(ok?"ok":"bad")}
-$("registrationForm").addEventListener("submit",async e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const btn=$("submitBtn"),msg=$("formMsg"),params=new URLSearchParams();["nama","tiktok","ign","contact","role","reason"].forEach(k=>params.append(k,form.elements[k].value.trim()));btn.disabled=true;btn.textContent="MENGIRIM...";msg.className="msg";
-try{const res=await fetch(SCRIPT_URL,{method:"POST",body:params});const data=await res.json();if(!data.success)throw new Error(data.message||"Pendaftaran gagal.");message(msg,"Pendaftaran berhasil! Nomor Anda: "+data.nomor+". Simpan nomor ini untuk cek status.",true);form.reset();$("nomorStatus").value=data.nomor;$("contactStatus").value=params.get("contact");}
-catch(err){message(msg,"Pendaftaran belum berhasil dikonfirmasi: "+err.message,false);}finally{btn.disabled=false;btn.textContent="KIRIM PENDAFTARAN";}});
-$("checkBtn").onclick=async()=>{const nomor=$("nomorStatus").value.trim(),contact=$("contactStatus").value.trim(),msg=$("statusMsg");if(!nomor||!contact){message(msg,"Nomor pendaftaran dan kontak wajib diisi.",false);return;}const btn=$("checkBtn");btn.disabled=true;btn.textContent="MEMERIKSA...";
-try{const url=SCRIPT_URL+"?aksi=cekStatus&nomor="+encodeURIComponent(nomor)+"&contact="+encodeURIComponent(contact);const res=await fetch(url);const data=await res.json();if(!data.success||!data.ditemukan)throw new Error(data.message||"Data tidak ditemukan.");message(msg,"Nomor "+data.nomor+" — Status: "+data.status,true);}
-catch(err){message(msg,err.message,false);}finally{btn.disabled=false;btn.textContent="CEK STATUS";}};
-</script></body></html>
+  // URL WEB APP GOOGLE APPS SCRIPT EXECREATOR
+  const SCRIPT_URL =
+    "https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  const form = document.getElementById("registrationForm");
+  const submitBtn = document.getElementById("submitBtn");
+  const messageBox = document.getElementById("formMessage");
+
+  function showMessage(message, type) {
+    messageBox.textContent = message;
+    messageBox.className = type;
+  }
+
+  form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
+    const formData = new FormData(form);
+    const data = new URLSearchParams();
+
+    // Nama parameter HARUS sama dengan Apps Script.
+    ["nama", "tiktok", "idff", "ign", "usia", "link"].forEach(function(key) {
+      data.append(key, formData.get(key).toString().trim());
+    });
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "MENGIRIM...";
+    messageBox.className = "";
+    messageBox.textContent = "";
+
+    try {
+      const response = await fetch(SCRIPT_URL, {
+        method: "POST",
+        body: data,
+        redirect: "follow"
+      });
+
+      if (!response.ok) {
+        throw new Error("Server memberikan respons yang tidak berhasil.");
+      }
+
+      const result = await response.json();
+
+      if (result.success === true) {
+        showMessage(
+          "Pendaftaran berhasil! Nomor pendaftaran Anda: " +
+          result.nomor +
+          ". Simpan nomor tersebut.",
+          "success"
+        );
+        form.reset();
+      } else {
+        throw new Error(result.message || "Pendaftaran belum berhasil.");
+      }
+
+    } catch (error) {
+      console.error("Kesalahan pendaftaran:", error);
+
+      showMessage(
+        "Belum dapat memastikan pendaftaran berhasil. " +
+        "Periksa koneksi dan konfigurasi Apps Script. " +
+        "Jangan kirim ulang sebelum memeriksa Google Spreadsheet.",
+        "error"
+      );
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "KIRIM PENDAFTARAN";
+    }
+  });
+</script>
+
+</body>
+</html>
