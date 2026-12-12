@@ -1,64 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<meta name="description" content="EXECRATOR — komunitas kreator Free Fire. Berkarya, berkolaborasi, dan berkembang bersama.">
+<title>EXECRATOR | Free Fire Creator Community</title>
+<style>
+:root{--bg:#0b0b0f;--panel:#15151c;--panel2:#1d1d26;--red:#ed2638;--gold:#f3bd55;--white:#f7f7fb;--muted:#aaaab6;--line:#30303b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0b0feF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:950;letter-spacing:2px}.mark{width:46px;height:46px;border-radius:50%;background:#08080b;display:grid;place-items:center;overflow:hidden;border:1px solid #888;box-shadow:0 0 0 2px #ed263833}.mark img{width:100%;height:100%;object-fit:contain;padding:4px}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:3px;margin-top:-5px}
+nav{display:flex;gap:24px;font-size:13px;color:#ddd}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px}
+.hero{padding:90px 0 75px;background:radial-gradient(ellipse at 80% 30%,#5c1424 0,transparent 35%),linear-gradient(120deg,#101015,#171017 60%,#101015);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,82px);line-height:.98;letter-spacing:-3px;margin:18px 0}.accent{color:var(--red);text-shadow:0 0 30px #ed263844}.hero p{color:#c5c3cc;max-width:570px;font-size:17px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:13px 20px;font-weight:800;cursor:pointer;transition:.2s}.btn-primary{background:var(--red);color:white;box-shadow:0 8px 25px #ed263833}.btn-primary:hover{transform:translateY(-2px);background:#ff394b}.btn-outline{border:1px solid #55515d;color:white;background:transparent}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.emblem{min-height:330px;border:1px solid #6c2936;border-radius:28px;background:linear-gradient(145deg,#25131b,#111117 70%);display:grid;place-items:center;position:relative;box-shadow:0 25px 70px #0008}.emblem:before{content:"";position:absolute;width:270px;height:270px;border:2px solid #ed263866;border-radius:50%;box-shadow:0 0 60px #ed263822,inset 0 0 45px #ed263822}.crest{position:relative;text-align:center;z-index:1}.crest .symbol{width:206px;height:206px;max-width:65vw;display:grid;place-items:center;margin:0 auto;border-radius:50%;background:radial-gradient(circle,#17171e 0%,#08080b 72%);border:1px solid #777;box-shadow:0 0 0 5px #ed26381c,0 12px 35px #0009;overflow:hidden}.crest .symbol img{width:100%;height:100%;object-fit:contain;padding:19px;filter:drop-shadow(0 4px 9px #ffffff22)}.crest strong{display:block;font-size:30px;letter-spacing:5px;margin-top:18px}.crest span{color:var(--gold);font-size:10px;letter-spacing:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.stat{background:#ffffff09;border:1px solid #ffffff15;border-radius:13px;padding:13px}.stat b{display:block;font-size:22px;color:var(--gold)}.stat span{font-size:11px;color:var(--muted)}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{font-size:11px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:23px}.card .icon{width:45px;height:45px;border-radius:12px;display:grid;place-items:center;background:#ed26381c;color:var(--gold);font-size:22px}.card h3{margin:15px 0 6px}.card p{margin:0;color:var(--muted);font-size:14px}
+.dark-band{background:linear-gradient(100deg,#171017,#15151c);border-block:1px solid var(--line)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.feature-list{display:grid;gap:13px}.feature{display:flex;gap:13px;background:var(--panel);padding:15px;border:1px solid var(--line);border-radius:13px}.check{color:var(--gold);font-weight:900}.feature b{display:block}.feature span{font-size:13px;color:var(--muted)}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{background:var(--panel);padding:20px;border-radius:15px;border:1px solid var(--line)}.step:before{counter-increment:step;content:"0" counter(step);color:var(--red);font-size:24px;font-weight:950}.step h3{margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+.event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.event{border-left:3px solid var(--red);background:var(--panel);padding:18px;border-radius:0 13px 13px 0}.event small{color:var(--gold);font-weight:800;letter-spacing:1px}.event h3{margin:6px 0}.event p{color:var(--muted);font-size:13px;margin:0}
+.join{background:radial-gradient(ellipse at 50% 0,#501322 0,transparent 60%),#111116;border-block:1px solid var(--line)}.join-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}.join-copy h2{font-size:38px;line-height:1.1;margin:10px 0}.join-copy p{color:var(--muted)}form{background:var(--panel);padding:24px;border:1px solid var(--line);border-radius:17px}.field{margin-bottom:14px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:6px;color:#ddd}.field input,.field select,.field textarea{width:100%;background:#0d0d12;border:1px solid #393944;border-radius:9px;padding:12px;color:white;font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red)}.field textarea{min-height:85px;resize:vertical}.form-note{font-size:11px;color:var(--muted);margin:12px 0 0}.success{display:none;margin-top:12px;padding:12px;border-radius:9px;background:#17452c;color:#b8f3cd;font-size:13px}
+footer{padding:30px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.social{display:flex;gap:15px;color:#eee}
+@media(max-width:800px){.hero-grid,.two-col,.join-grid{grid-template-columns:1fr}.hero{padding:65px 0}.emblem{min-height:280px}.cards,.event-list{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#111116;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}}
+@media(max-width:520px){.cards,.event-list{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:18px}.steps{grid-template-columns:1fr 1fr}.foot{flex-direction:column;align-items:flex-start}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark"><img src="execrator-logo-transparent.png" alt="Logo EXE"></span><span>EXECRATOR<small>FREE FIRE CREATOR COMMUNITY</small></span></a>
+<button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+<nav id="nav"><a href="#about">Tentang</a><a href="#program">Program</a><a href="#event">Event</a><a href="#join">Gabung</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Free Fire Creator Community</div><h1>CREATE.<br><span class="accent">CONNECT.</span><br>CONQUER.</h1>
+<p>Tempat berkumpulnya kreator Free Fire untuk berkarya, belajar, berkolaborasi, dan berkembang bersama. Tidak harus terkenal untuk memulai—yang penting berani berkarya.</p>
+<div class="actions"><a class="btn btn-primary" href="#join">Gabung EXECRATOR ↗</a><a class="btn btn-outline" href="#program">Jelajahi Program</a></div>
+<div class="stats"><div class="stat"><b>100</b><span>TARGET ANGGOTA</span></div><div class="stat"><b>1 Video</b><span>TARGET KONTEN HARIAN</span></div><div class="stat"><b>1 Team</b><span>TUMBUH BERSAMA</span></div></div>
+</div>
+<div class="emblem"><div class="crest"><img class="symbol" src="data:image/webp;base64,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" alt="Logo resmi EXECRATOR"><strong>EXECRATOR</strong><span>ONE COMMUNITY · ONE CREATION</span></div></div>
+</div></section>
 
-const menuBtn = document.getElementById('menuBtn');
-const nav = document.getElementById('nav');
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">Who We Are</div><h2>Bukan Sekadar Komunitas Game</h2><p>EXECRATOR adalah rumah untuk kreator Free Fire—mulai dari pemula hingga kreator berpengalaman—agar bisa saling mendukung dan menghasilkan karya positif.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">🎬</div><h3>Kreativitas</h3><p>Mengembangkan ide, kemampuan editing, storytelling, dan ciri khas konten setiap anggota.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Kolaborasi</h3><p>Membuka kesempatan membuat konten bersama dan saling memperluas jangkauan audiens.</p></div>
+<div class="card"><div class="icon">🚀</div><h3>Perkembangan</h3><p>Belajar konsisten, mengevaluasi konten, dan bertumbuh dengan target yang realistis.</p></div>
+</div></div></section>
 
-menuBtn.addEventListener('click', () => {
-  nav.classList.toggle('open');
+<section class="dark-band" id="program"><div class="wrap two-col">
+<div><div class="eyebrow">Our Programs</div><h2 style="font-size:38px;line-height:1.15">Berkarya Lebih Jauh Bersama EXECRATOR</h2><p style="color:var(--muted)">Program sederhana dan rutin untuk menjaga komunitas tetap aktif, kreatif, serta saling terhubung.</p><a class="btn btn-primary" href="#join">Ikut Bergabung</a></div>
+<div class="feature-list">
+<div class="feature"><div class="check">✦</div><div><b>Creator Challenge</b><span>Tantangan konten mingguan dengan tema berbeda.</span></div></div>
+<div class="feature"><div class="check">✦</div><div><b>Creator Spotlight</b><span>Memperkenalkan karya dan perjalanan kreator anggota.</span></div></div>
+<div class="feature"><div class="check">✦</div><div><b>Collab Project</b><span>Produksi video bersama antaranggota.</span></div></div>
+<div class="feature"><div class="check">✦</div><div><b>Creator Class</b><span>Berbagi tips editing, ide video, dan pengelolaan akun.</span></div></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">How To Join</div><h2>Langkah Bergabung</h2><p>Proses terbuka dan mudah untuk siapa saja yang ingin belajar serta berkarya.</p></div>
+<div class="steps"><div class="step"><h3>Isi Formulir</h3><p>Kenalkan diri dan akun TikTok kamu.</p></div><div class="step"><h3>Kenalan</h3><p>Admin menghubungi untuk informasi komunitas.</p></div><div class="step"><h3>Mulai Berkarya</h3><p>Ikuti challenge dan kegiatan kreator.</p></div><div class="step"><h3>Tumbuh Bersama</h3><p>Kolaborasi dan dukung karya anggota.</p></div></div></div></section>
+
+<section class="dark-band" id="event"><div class="wrap"><div class="section-head"><div class="eyebrow">Community Activities</div><h2>Agenda Komunitas</h2><p>Contoh agenda rutin yang dapat disesuaikan oleh pengurus.</p></div>
+<div class="event-list">
+<div class="event"><small>MINGGUAN</small><h3>Creator Challenge</h3><p>Buat video sesuai tema dan bagikan dengan identitas EXECRATOR.</p></div>
+<div class="event"><small>DUA MINGGUAN</small><h3>Fun Match</h3><p>Main bersama untuk mempererat pertemanan dan membuat momen konten.</p></div>
+<div class="event"><small>BULANAN</small><h3>Creator of The Month</h3><p>Apresiasi anggota berdasarkan kreativitas, konsistensi, dan kolaborasi.</p></div>
+</div></div></section>
+
+<section class="join" id="join"><div class="wrap join-grid">
+<div class="join-copy"><div class="eyebrow">Join The Community</div><h2>Siap Jadi Bagian dari EXECRATOR?</h2><p>Isi formulir minat bergabung. Admin komunitas akan menindaklanjuti melalui kontak yang kamu cantumkan.</p><p><b style="color:var(--gold)">Satu Komunitas. Satu Karya. Tumbuh Bersama.</b></p></div>
+<form id="joinForm">
+<div class="field"><label for="name">Nama panggilan *</label><input id="name" required maxlength="40" placeholder="Nama kamu"></div>
+<div class="field"><label for="ff">Nickname Free Fire *</label><input id="ff" required maxlength="40" placeholder="Nickname dalam game"></div>
+<div class="field"><label for="tiktok">Username TikTok *</label><input id="tiktok" required maxlength="50" placeholder="@username"></div>
+<div class="field"><label for="role">Minat di komunitas</label><select id="role"><option>Kreator gameplay</option><option>Editor video</option><option>Kreator hiburan/meme</option><option>Streamer</option><option>Belajar menjadi kreator</option></select></div>
+<div class="field"><label for="contact">Kontak yang bisa dihubungi *</label><input id="contact" required maxlength="60" placeholder="WhatsApp atau Discord"></div>
+<div class="field"><label for="reason">Alasan ingin bergabung (opsional)</label><textarea id="reason" maxlength="300" placeholder="Ceritakan sedikit tentang tujuanmu..."></textarea></div>
+<button class="btn btn-primary" type="submit" style="width:100%">Kirim Minat Bergabung ↗</button>
+<p class="form-note">Demo website: formulir ini belum mengirim data ke admin/server. Hubungkan ke Google Forms atau backend sebelum dipublikasikan.</p>
+<div class="success" id="success" role="status">Terima kasih! Formulir demo berhasil diisi. Silakan hubungi admin EXECRATOR untuk pendaftaran resmi.</div>
+</form></div></section>
+</main>
+<footer><div class="wrap foot"><div><b style="color:white;letter-spacing:2px">EXECRATOR</b><br>© <span id="year"></span> EXECRATOR Creator Community. Dibuat untuk berkarya bersama.</div><div class="social"><a href="#join">Recruitment</a><a href="#program">Program</a><a href="#home">Kembali ke atas ↑</a></div></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('joinForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('success').style.display='block';
+ e.target.reset();
 });
-
-nav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => nav.classList.remove('open'));
-});
-
-document.getElementById('year').textContent =
-  new Date().getFullYear();
-
-const SCRIPT_URL =
-  "https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
-
-const form = document.getElementById('joinForm');
-const success = document.getElementById('success');
-const submitButton = form.querySelector('button[type="submit"]');
-
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-
-  submitButton.disabled = true;
-  submitButton.textContent = 'Mengirim...';
-
-  const data = new URLSearchParams({
-    nama: document.getElementById('name').value.trim(),
-    ign: document.getElementById('ff').value.trim(),
-    tiktok: document.getElementById('tiktok').value.trim(),
-    contact: document.getElementById('contact').value.trim(),
-    role: document.getElementById('role').value,
-    reason: document.getElementById('reason').value.trim()
-  });
-
-  try {
-    await fetch(SCRIPT_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      body: data
-    });
-
-    success.style.display = 'block';
-    success.textContent =
-      'Permintaan pendaftaran telah dikirim. Admin akan memeriksa data di database EXECRATOR.';
-
-    form.reset();
-
-  } catch (error) {
-    success.style.display = 'block';
-    success.style.background = '#5a2020';
-    success.style.color = '#ffffff';
-    success.textContent =
-      'Pengiriman mengalami kendala. Silakan periksa koneksi dan coba kembali.';
-  } finally {
-    submitButton.disabled = false;
-    submitButton.textContent = 'Kirim Minat Bergabung ↗';
-  }
-});
-<p class="form-note">
-  Data pendaftaran dikirim ke database EXECRATOR.
-</p>
+</script>
+</body></html>
