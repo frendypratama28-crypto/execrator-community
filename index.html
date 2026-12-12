@@ -16,7 +16,7 @@
 <div class="statusbox" id="status"><h3>CEK STATUS PENDAFTARAN</h3><p class="intro">Masukkan nomor pendaftaran dan kontak yang digunakan saat mendaftar.</p><div class="fields"><div class="field"><label for="nomorStatus">Nomor pendaftaran</label><input id="nomorStatus" placeholder="EXE-XXXXXXXX"></div><div class="field"><label for="contactStatus">Nomor WhatsApp / kontak</label><input id="contactStatus" placeholder="Kontak saat mendaftar"></div></div><button class="btn gold" id="checkBtn" type="button">CEK STATUS</button><div id="statusMsg" class="msg"></div></div>
 </div></section></main><footer>© <span id="year"></span> EXECREATOR Community<br><a class="admin" href="https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xj5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec?view=admin">ADMIN</a></footer>
 <script>
-const SCRIPT_URL="https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xj5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
+const SCRIPT_URL="https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
 $("year").textContent=new Date().getFullYear();
 function $(id){return document.getElementById(id)}function message(el,text,ok){el.textContent=text;el.className="msg "+(ok?"ok":"bad")}
 $("registrationForm").addEventListener("submit",async e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const btn=$("submitBtn"),msg=$("formMsg"),params=new URLSearchParams();["nama","tiktok","ign","contact","role","reason"].forEach(k=>params.append(k,form.elements[k].value.trim()));btn.disabled=true;btn.textContent="MENGIRIM...";msg.className="msg";
