@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,342 +6,95 @@
   <meta name="theme-color" content="#101014">
   <meta name="description" content="EXECREATOR — Komunitas Kreator Free Fire. Berkarya, berkolaborasi, dan berkembang bersama.">
   <title>EXECREATOR | Free Fire Creator Community</title>
-
   <style>
     :root {
-      --bg: #101014;
-      --panel: #19191f;
-      --red: #e53935;
-      --gold: #ffc857;
-      --white: #f5f5f5;
-      --muted: #aaaab4;
-      --border: rgba(255,255,255,.1);
+      --bg:#101014; --panel:#19191f; --red:#e53935; --gold:#ffc857;
+      --white:#f5f5f5; --muted:#aaaab4; --border:rgba(255,255,255,.1);
     }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--white);
-      line-height: 1.6;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .container {
-      width: min(1100px, 92%);
-      margin: auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(16,16,20,.95);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-    }
-
-    .navbar {
-      min-height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 900;
-      letter-spacing: 2px;
-      color: var(--gold);
-      font-size: 21px;
-    }
-
-    .brand img {
-      width: 45px;
-      height: 45px;
-      object-fit: contain;
-    }
-
-    nav {
-      display: flex;
-      gap: 22px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    nav a:hover { color: var(--gold); }
-
-    .hero {
-      padding: 95px 0 85px;
-      background:
-        radial-gradient(circle at 80% 20%, rgba(229,57,53,.22), transparent 35%),
-        radial-gradient(circle at 10% 90%, rgba(255,200,87,.1), transparent 35%);
-    }
-
-    .hero-content {
-      max-width: 780px;
-    }
-
-    .tag {
-      display: inline-block;
-      border: 1px solid rgba(255,200,87,.4);
-      color: var(--gold);
-      border-radius: 30px;
-      padding: 7px 15px;
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 1px;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: clamp(42px, 8vw, 76px);
-      line-height: 1.05;
-      font-weight: 900;
-      margin-bottom: 20px;
-    }
-
-    h1 span { color: var(--red); }
-
-    .hero p {
-      max-width: 620px;
-      color: var(--muted);
-      font-size: 17px;
-      margin-bottom: 28px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 13px 23px;
-      border-radius: 8px;
-      font-weight: bold;
-      background: var(--red);
-      color: white;
-      border: 0;
-      cursor: pointer;
-      transition: .2s;
-    }
-
-    .btn:hover {
-      background: #c62828;
-      transform: translateY(-2px);
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: #171717;
-    }
-
-    .btn-gold:hover { background: #f0b83f; }
-
-    section { padding: 75px 0; }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 38px;
-    }
-
-    .section-title h2 {
-      font-size: clamp(28px, 5vw, 40px);
-      margin-bottom: 10px;
-    }
-
-    .section-title p {
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      padding: 25px;
-      border-radius: 14px;
-    }
-
-    .card .symbol {
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .card h3 {
-      color: var(--gold);
-      margin-bottom: 9px;
-    }
-
-    .card p { color: var(--muted); font-size: 14px; }
-
-    .join-section {
-      background: #15151b;
-    }
-
-    .form-wrap {
-      max-width: 720px;
-      margin: auto;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: clamp(20px, 5vw, 38px);
-    }
-
-    .form-wrap h2 {
-      font-size: 29px;
-      margin-bottom: 8px;
-    }
-
-    .form-intro {
-      color: var(--muted);
-      margin-bottom: 25px;
-      font-size: 14px;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 17px;
-    }
-
-    .field { margin-bottom: 17px; }
-
-    .field.full { grid-column: 1 / -1; }
-
-    label {
-      display: block;
-      font-size: 13px;
-      font-weight: bold;
-      margin-bottom: 7px;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 13px 14px;
-      border-radius: 8px;
-      border: 1px solid #393943;
-      background: #101014;
-      color: white;
-      font: inherit;
-      outline: none;
-    }
-
-    input:focus, textarea:focus {
-      border-color: var(--gold);
-    }
-
-    input::placeholder, textarea::placeholder {
-      color: #777783;
-    }
-
-    textarea {
-      min-height: 100px;
-      resize: vertical;
-    }
-
-    .form-note {
-      color: var(--muted);
-      font-size: 12px;
-      margin: 15px 0;
-    }
-
-    #submitBtn {
-      width: 100%;
-      font-size: 15px;
-    }
-
-    #formMessage {
-      display: none;
-      padding: 14px;
-      margin-top: 17px;
-      border-radius: 8px;
-      font-size: 14px;
-      overflow-wrap: anywhere;
-    }
-
-    #formMessage.success {
-      display: block;
-      color: #a8f0bd;
-      background: rgba(46,160,90,.13);
-      border: 1px solid rgba(46,160,90,.4);
-    }
-
-    #formMessage.error {
-      display: block;
-      color: #ffaaaa;
-      background: rgba(229,57,53,.12);
-      border: 1px solid rgba(229,57,53,.4);
-    }
-
-    footer {
-      padding: 30px 0;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    @media (max-width: 700px) {
-      .navbar {
-        flex-direction: column;
-        padding: 13px 0;
-      }
-
-      nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px;
-      }
-
-      .hero { padding: 65px 0; }
-
-      .grid { grid-template-columns: 1fr; }
-
-      .form-grid { grid-template-columns: 1fr; }
-
-      .field.full { grid-column: auto; }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(16,16,20,.95);border-bottom:1px solid var(--border);backdrop-filter:blur(12px)}
+    .navbar{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:2px;color:var(--gold);font-size:21px}
+    .brand-logo{width:48px;height:48px;object-fit:contain;display:block}
+    nav{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    nav a:hover{color:var(--gold)}
+    .hero{padding:95px 0 85px;background:radial-gradient(circle at 80% 20%,rgba(229,57,53,.22),transparent 35%),radial-gradient(circle at 10% 90%,rgba(255,200,87,.1),transparent 35%)}
+    .hero-content{max-width:780px}
+    .tag{display:inline-block;border:1px solid rgba(255,200,87,.4);color:var(--gold);border-radius:30px;padding:7px 15px;font-size:12px;font-weight:bold;letter-spacing:1px;margin-bottom:20px}
+    h1{font-size:clamp(42px,8vw,76px);line-height:1.05;font-weight:900;margin-bottom:20px}
+    h1 span{color:var(--red)}
+    .hero p{max-width:620px;color:var(--muted);font-size:17px;margin-bottom:28px}
+    .btn{display:inline-block;padding:13px 23px;border-radius:8px;font-weight:bold;background:var(--red);color:white;border:0;cursor:pointer;transition:.2s}
+    .btn:hover{background:#c62828;transform:translateY(-2px)}
+    .btn-gold{background:var(--gold);color:#171717}
+    .btn-gold:hover{background:#f0b83f}
+    .btn:disabled{opacity:.65;cursor:wait;transform:none}
+    section{padding:75px 0}
+    .section-title{text-align:center;margin-bottom:38px}
+    .section-title h2{font-size:clamp(28px,5vw,40px);margin-bottom:10px}
+    .section-title p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:var(--panel);border:1px solid var(--border);padding:25px;border-radius:14px}
+    .card .symbol{font-size:30px;margin-bottom:12px}
+    .card h3{color:var(--gold);margin-bottom:9px}
+    .card p{color:var(--muted);font-size:14px}
+    .join-section{background:#15151b}
+    .form-wrap{max-width:720px;margin:auto;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:clamp(20px,5vw,38px)}
+    .form-wrap h2{font-size:29px;margin-bottom:8px}
+    .form-intro{color:var(--muted);margin-bottom:25px;font-size:14px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    .field{margin-bottom:17px}
+    .field.full{grid-column:1/-1}
+    label{display:block;font-size:13px;font-weight:bold;margin-bottom:7px}
+    input,textarea,select{width:100%;padding:13px 14px;border-radius:8px;border:1px solid #393943;background:#101014;color:white;font:inherit;outline:none}
+    input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+    input::placeholder,textarea::placeholder{color:#777783}
+    textarea{min-height:100px;resize:vertical}
+    .form-note{color:var(--muted);font-size:12px;margin:15px 0}
+    #submitBtn{width:100%;font-size:15px}
+    .result{display:none;padding:14px;margin-top:17px;border-radius:8px;font-size:14px;overflow-wrap:anywhere}
+    .result.success{display:block;color:#a8f0bd;background:rgba(46,160,90,.13);border:1px solid rgba(46,160,90,.4)}
+    .result.error{display:block;color:#ffaaaa;background:rgba(229,57,53,.12);border:1px solid rgba(229,57,53,.4)}
+    .result.info{display:block;color:#ffe0a0;background:rgba(255,200,87,.09);border:1px solid rgba(255,200,87,.3)}
+    .status-section{background:var(--bg);padding-top:0}
+    .status-wrap{max-width:720px;margin:auto;background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:clamp(20px,5vw,30px)}
+    .status-wrap h2{font-size:22px;color:var(--gold);margin-bottom:8px}
+    .status-wrap p{color:var(--muted);font-size:14px;margin-bottom:22px}
+    footer{padding:30px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:700px){
+      .navbar{flex-direction:column;padding:13px 0}
+      nav{flex-wrap:wrap;justify-content:center;gap:14px}.brand-logo{width:42px;height:42px}
+      .hero{padding:65px 0}
+      .grid,.form-grid{grid-template-columns:1fr}
+      .field.full{grid-column:auto}
     }
   </style>
 </head>
-
 <body>
-
 <header>
   <div class="container navbar">
-    <a href="#" class="brand">
-      <img src="execreator-logo-transparent.png" alt="Logo EXECREATOR"
-           onerror="this.style.display='none'">
-      EXECREATOR
+    <a href="#home" class="brand" aria-label="EXECREATOR Beranda">
+      <img src="data:image/webp;base64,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" alt="Logo EXECREATOR" class="brand-logo">
+      <span>EXECREATOR</span>
     </a>
-
     <nav>
-      <a href="#home">Beranda</a>
-      <a href="#about">Tentang</a>
-      <a href="#program">Program</a>
-      <a href="#join">Gabung</a>
+      <a href="#home">Beranda</a><a href="#about">Tentang</a>
+      <a href="#program">Program</a><a href="#join">Daftar</a><a href="#status">Cek Status</a>
     </nav>
   </div>
 </header>
 
 <main>
-
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-content">
         <div class="tag">FREE FIRE CREATOR COMMUNITY</div>
         <h1>CREATE YOUR<br><span>OWN LEGACY.</span></h1>
-        <p>
-          EXECREATOR adalah komunitas kreator Free Fire untuk berkarya,
-          berbagi ide, membangun relasi, dan berkembang bersama.
-        </p>
+        <p>EXECREATOR adalah komunitas kreator Free Fire untuk berkarya, berbagi ide, membangun relasi, dan berkembang bersama.</p>
         <a class="btn btn-gold" href="#join">DAFTAR SEKARANG</a>
       </div>
     </div>
@@ -350,58 +102,22 @@
 
   <section id="about">
     <div class="container">
-      <div class="section-title">
-        <h2>TENTANG EXECREATOR</h2>
-        <p>Satu komunitas, banyak kreativitas, satu tujuan untuk berkembang.</p>
-      </div>
-
+      <div class="section-title"><h2>TENTANG EXECREATOR</h2><p>Satu komunitas, banyak kreativitas, satu tujuan untuk berkembang.</p></div>
       <div class="grid">
-        <div class="card">
-          <div class="symbol">🎮</div>
-          <h3>Komunitas</h3>
-          <p>Tempat berkumpulnya kreator yang memiliki minat terhadap Free Fire.</p>
-        </div>
-
-        <div class="card">
-          <div class="symbol">🎬</div>
-          <h3>Kreativitas</h3>
-          <p>Mengembangkan ide dan karya konten dengan ciri khas masing-masing.</p>
-        </div>
-
-        <div class="card">
-          <div class="symbol">🤝</div>
-          <h3>Kolaborasi</h3>
-          <p>Membangun kerja sama dan saling mendukung antaranggota komunitas.</p>
-        </div>
+        <div class="card"><div class="symbol">🎮</div><h3>Komunitas</h3><p>Tempat berkumpulnya kreator yang memiliki minat terhadap Free Fire.</p></div>
+        <div class="card"><div class="symbol">🎬</div><h3>Kreativitas</h3><p>Mengembangkan ide dan karya konten dengan ciri khas masing-masing.</p></div>
+        <div class="card"><div class="symbol">🤝</div><h3>Kolaborasi</h3><p>Membangun kerja sama dan saling mendukung antaranggota komunitas.</p></div>
       </div>
     </div>
   </section>
 
   <section id="program">
     <div class="container">
-      <div class="section-title">
-        <h2>PROGRAM KOMUNITAS</h2>
-        <p>Kegiatan untuk mendukung perkembangan kreator.</p>
-      </div>
-
+      <div class="section-title"><h2>PROGRAM KOMUNITAS</h2><p>Kegiatan untuk mendukung perkembangan kreator.</p></div>
       <div class="grid">
-        <div class="card">
-          <div class="symbol">📱</div>
-          <h3>Content Creator</h3>
-          <p>Mengembangkan konten Free Fire di platform TikTok.</p>
-        </div>
-
-        <div class="card">
-          <div class="symbol">🔥</div>
-          <h3>Event Komunitas</h3>
-          <p>Kegiatan bersama untuk mempererat hubungan antaranggota.</p>
-        </div>
-
-        <div class="card">
-          <div class="symbol">🚀</div>
-          <h3>Pengembangan</h3>
-          <p>Berbagi pengalaman dan belajar meningkatkan kualitas konten.</p>
-        </div>
+        <div class="card"><div class="symbol">📱</div><h3>Content Creator</h3><p>Mengembangkan konten Free Fire di platform TikTok.</p></div>
+        <div class="card"><div class="symbol">🔥</div><h3>Event Komunitas</h3><p>Kegiatan bersama untuk mempererat hubungan antaranggota.</p></div>
+        <div class="card"><div class="symbol">🚀</div><h3>Pengembangan</h3><p>Berbagi pengalaman dan belajar meningkatkan kualitas konten.</p></div>
       </div>
     </div>
   </section>
@@ -410,142 +126,132 @@
     <div class="container">
       <div class="form-wrap">
         <h2>FORMULIR PENDAFTARAN</h2>
-        <p class="form-intro">
-          Isi data berikut dengan benar untuk mendaftar sebagai anggota EXECREATOR.
-        </p>
+        <p class="form-intro">Isi data dengan benar untuk mendaftar menjadi anggota EXECREATOR.</p>
 
         <form id="registrationForm">
           <div class="form-grid">
-
             <div class="field">
-              <label for="nama">Nama Creator *</label>
-              <input id="nama" name="nama" type="text"
-                     placeholder="Masukkan nama kreator" required maxlength="80">
+              <label for="nama">Nama *</label>
+              <input id="nama" name="nama" type="text" placeholder="Masukkan nama" maxlength="40" required>
             </div>
-
             <div class="field">
               <label for="tiktok">Username TikTok *</label>
-              <input id="tiktok" name="tiktok" type="text"
-                     placeholder="@username" required maxlength="80">
+              <input id="tiktok" name="tiktok" type="text" placeholder="@username" maxlength="50" required>
             </div>
-
             <div class="field">
-              <label for="idff">ID Free Fire *</label>
-              <input id="idff" name="idff" type="text"
-                     placeholder="Masukkan ID Free Fire" required maxlength="30">
+              <label for="ign">Nama In Game (IGN) *</label>
+              <input id="ign" name="ign" type="text" placeholder="Nama akun di dalam game" maxlength="40" required>
             </div>
-
             <div class="field">
-              <label for="ign">Nama In Game *</label>
-              <input id="ign" name="ign" type="text"
-                     placeholder="Nama akun di dalam game" required maxlength="80">
+              <label for="contact">Nomor WhatsApp / kontak *</label>
+              <input id="contact" name="contact" type="tel" placeholder="Contoh: 08xxxxxxxxxx" maxlength="60" required>
             </div>
-
-            <div class="field">
-              <label for="usia">Usia *</label>
-              <input id="usia" name="usia" type="number"
-                     placeholder="Masukkan usia" min="13" max="100" required>
+            <div class="field full">
+              <label for="role">Minat / peran konten</label>
+              <select id="role" name="role">
+                <option value="">Pilih minat (opsional)</option>
+                <option>Kreator gameplay</option>
+                <option>Editor video</option>
+                <option>Streamer</option>
+                <option>Kreator hiburan / meme</option>
+                <option>Belajar menjadi kreator</option>
+                <option>Lainnya</option>
+              </select>
             </div>
-
-            <div class="field">
-              <label for="link">Link Konten *</label>
-              <input id="link" name="link" type="url"
-                     placeholder="https://www.tiktok.com/..." required maxlength="500">
+            <div class="field full">
+              <label for="reason">Alasan ingin bergabung</label>
+              <textarea id="reason" name="reason" maxlength="300" placeholder="Ceritakan alasan ingin bergabung (opsional)"></textarea>
             </div>
-
           </div>
-
-          <p class="form-note">
-            * Wajib diisi. Pastikan data sudah benar sebelum dikirim.
-            Jika belum cukup umur, mintalah izin orang tua/wali sebelum
-            mengirimkan data pendaftaran.
-          </p>
-
-          <button class="btn" id="submitBtn" type="submit">
-            KIRIM PENDAFTARAN
-          </button>
-
-          <div id="formMessage" role="status" aria-live="polite"></div>
+          <p class="form-note">* Wajib diisi. Gunakan kontak yang sama saat melakukan pengecekan status.</p>
+          <button class="btn" id="submitBtn" type="submit">KIRIM PENDAFTARAN</button>
+          <div id="formMessage" class="result" role="status" aria-live="polite"></div>
         </form>
       </div>
     </div>
   </section>
 
+  <section class="status-section" id="status">
+    <div class="container">
+      <div class="status-wrap">
+        <h2>CEK STATUS PENDAFTARAN</h2>
+        <p>Masukkan nomor pendaftaran dan kontak yang digunakan saat mendaftar.</p>
+        <form id="statusForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="nomor">Nomor pendaftaran</label>
+              <input id="nomor" name="nomor" type="text" placeholder="Contoh: EXE-XXXXXXXX" required>
+            </div>
+            <div class="field">
+              <label for="statusContact">Nomor WhatsApp / kontak</label>
+              <input id="statusContact" name="contact" type="tel" placeholder="Kontak saat mendaftar" required>
+            </div>
+          </div>
+          <button class="btn btn-gold" id="checkBtn" type="submit">CEK STATUS</button>
+          <div id="statusMessage" class="result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <div class="container">
-    © <span id="year"></span> EXECREATOR — Free Fire Creator Community.
-    Berkarya dan berkembang bersama.
-  </div>
-</footer>
+<footer><div class="container">© <span id="year"></span> EXECREATOR — Free Fire Creator Community. Berkarya dan berkembang bersama.</div></footer>
 
 <script>
-  // URL WEB APP GOOGLE APPS SCRIPT EXECREATOR
-  const SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
+  // URL Web App yang digunakan harus sama dengan deployment aktif Apps Script.
+  const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzKSU8Zpxdceaik6aKdj207p0_761qB6xvAe7j5cEnLj4pTTNFx7TGjoftrFpNgzPVR/exec";
 
   document.getElementById("year").textContent = new Date().getFullYear();
 
-  const form = document.getElementById("registrationForm");
+  const registrationForm = document.getElementById("registrationForm");
   const submitBtn = document.getElementById("submitBtn");
-  const messageBox = document.getElementById("formMessage");
+  const formMessage = document.getElementById("formMessage");
+  const statusForm = document.getElementById("statusForm");
+  const checkBtn = document.getElementById("checkBtn");
+  const statusMessage = document.getElementById("statusMessage");
 
-  function showMessage(message, type) {
-    messageBox.textContent = message;
-    messageBox.className = type;
+  function showResult(element, message, type) {
+    element.textContent = message;
+    element.className = "result " + type;
   }
 
-  form.addEventListener("submit", async function(event) {
+  // Parameter berikut SAMA PERSIS dengan doPost(e) pada Code.gs:
+  // nama, tiktok, ign, contact, role, reason.
+  registrationForm.addEventListener("submit", async function(event) {
     event.preventDefault();
+    if (!registrationForm.reportValidity()) return;
 
-    if (!form.reportValidity()) return;
-
-    const formData = new FormData(form);
-    const data = new URLSearchParams();
-
-    // Nama parameter HARUS sama dengan Apps Script.
-    ["nama", "tiktok", "idff", "ign", "usia", "link"].forEach(function(key) {
-      data.append(key, formData.get(key).toString().trim());
+    const formData = new FormData(registrationForm);
+    const payload = new URLSearchParams();
+    ["nama", "tiktok", "ign", "contact", "role", "reason"].forEach(function(key) {
+      payload.append(key, String(formData.get(key) || "").trim());
     });
 
     submitBtn.disabled = true;
     submitBtn.textContent = "MENGIRIM...";
-    messageBox.className = "";
-    messageBox.textContent = "";
+    formMessage.className = "result";
+    formMessage.textContent = "";
 
     try {
-      const response = await fetch(SCRIPT_URL, {
+      // mode:no-cors diperlukan untuk pengiriman sederhana lintas domain.
+      // Browser tidak dapat membaca balasan JSON dalam mode ini.
+      await fetch(SCRIPT_URL, {
         method: "POST",
-        body: data,
-        redirect: "follow"
+        mode: "no-cors",
+        body: payload
       });
 
-      if (!response.ok) {
-        throw new Error("Server memberikan respons yang tidak berhasil.");
-      }
-
-      const result = await response.json();
-
-      if (result.success === true) {
-        showMessage(
-          "Pendaftaran berhasil! Nomor pendaftaran Anda: " +
-          result.nomor +
-          ". Simpan nomor tersebut.",
-          "success"
-        );
-        form.reset();
-      } else {
-        throw new Error(result.message || "Pendaftaran belum berhasil.");
-      }
-
+      showResult(
+        formMessage,
+        "Permintaan pendaftaran sudah dikirim dari browser. Karena browser tidak dapat membaca balasan server, keberhasilan penyimpanan belum dapat dipastikan. Periksa Spreadsheet DATA PENDAFTARAN atau hubungi admin sebelum mengirim ulang.",
+        "info"
+      );
+      registrationForm.reset();
     } catch (error) {
-      console.error("Kesalahan pendaftaran:", error);
-
-      showMessage(
-        "Belum dapat memastikan pendaftaran berhasil. " +
-        "Periksa koneksi dan konfigurasi Apps Script. " +
-        "Jangan kirim ulang sebelum memeriksa Google Spreadsheet.",
+      console.error("Kesalahan pengiriman pendaftaran:", error);
+      showResult(
+        formMessage,
+        "Browser gagal mengirim permintaan. Periksa koneksi internet dan URL Web App Apps Script. Jika data mungkin sudah masuk ke Spreadsheet, periksa dahulu sebelum mencoba lagi.",
         "error"
       );
     } finally {
@@ -553,7 +259,51 @@
       submitBtn.textContent = "KIRIM PENDAFTARAN";
     }
   });
-</script>
 
+  // Parameter GET sesuai doGet(e) pada Code.gs: aksi=cekStatus, nomor, contact.
+  statusForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+    if (!statusForm.reportValidity()) return;
+
+    const nomor = document.getElementById("nomor").value.trim().toUpperCase();
+    const contact = document.getElementById("statusContact").value.trim();
+
+    checkBtn.disabled = true;
+    checkBtn.textContent = "MEMERIKSA...";
+    statusMessage.className = "result";
+    statusMessage.textContent = "";
+
+    const url = SCRIPT_URL
+      + "?aksi=cekStatus"
+      + "&nomor=" + encodeURIComponent(nomor)
+      + "&contact=" + encodeURIComponent(contact);
+
+    try {
+      const response = await fetch(url, { method: "GET", redirect: "follow" });
+      if (!response.ok) throw new Error("Server tidak memberikan respons yang berhasil.");
+
+      const result = await response.json();
+      if (result.success && result.ditemukan) {
+        showResult(
+          statusMessage,
+          "Nomor: " + result.nomor + " | Status: " + (result.status || "Belum ditentukan") + " | " + result.message,
+          "success"
+        );
+      } else {
+        showResult(statusMessage, result.message || "Data pendaftaran tidak ditemukan.", "error");
+      }
+    } catch (error) {
+      console.error("Kesalahan cek status:", error);
+      showResult(
+        statusMessage,
+        "Tidak dapat membaca jawaban server dari browser (kemungkinan pembatasan CORS). Pastikan URL deployment benar. Jika masalah tetap muncul, endpoint cek status perlu ditambahkan dukungan JSONP di Apps Script.",
+        "error"
+      );
+    } finally {
+      checkBtn.disabled = false;
+      checkBtn.textContent = "CEK STATUS";
+    }
+  });
+</script>
 </body>
 </html>
